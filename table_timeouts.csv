@@ -1,6 +1,0 @@
-algo,n,status,count
-bfs,30,MEMORY,2
-dfs_iterative,30,TIMEOUT,2
-dfs_recursive,50,TIMEOUT,2
-dp_bottomup,4000,TIMEOUT,2
-dp_topdown,1000,MEMORY,2
